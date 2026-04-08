@@ -154,10 +154,6 @@ Text messages are converted into sequences of numbers using tokenization. Words 
 
 
 
-##  Author
-
-Shivani K
-
 
 
 ##  Conclusion
